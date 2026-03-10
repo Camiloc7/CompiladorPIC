@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Compilador PIC - Salidas generadas
+dist_final/
+*_LIMPIA.xlsx
+diccionario_aprendidos.xlsx
+diccionario_base_BACKUP.json
+
+# Archivos temporales de depuración
+debug_*.py
+corregir_*.py
+agregar_*.py
+depurar_*.py
+explorar_*.py
